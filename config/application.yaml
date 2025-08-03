@@ -1,0 +1,7 @@
+spring:
+  profiles:
+    active: local
+
+bot:
+  name: Qbots7132_bot
+  token: 5152879177:AAHh6VtTZXDdS_5HU1kfKUoi1pSOuMiyCYQ
